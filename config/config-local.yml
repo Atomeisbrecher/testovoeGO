@@ -1,0 +1,16 @@
+server:
+  Port: :5000
+
+postgres:
+  DBHost: localhost
+  DBPort: 5432
+  DBUser: user
+  DBPass: password
+  DBname: app
+
+logger:
+  Development: true
+  DisableCaller: false
+  DisableStacktrace: false
+  Encoding: json
+  Level: info

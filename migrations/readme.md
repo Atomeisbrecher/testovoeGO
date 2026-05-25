@@ -1,0 +1,1 @@
+goose -dir ./migrations postgres "postgres://user:password@localhost:5432/dbname?sslmode=disable" status
